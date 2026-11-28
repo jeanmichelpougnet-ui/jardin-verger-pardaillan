@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jardin-verger-de-pardaillan.eu/sitemap.xml
