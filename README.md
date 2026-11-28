@@ -21,8 +21,9 @@ Ne jamais y recopier du CSS, du JavaScript ou des données.
 - `js/app.js` — Application
 - `js/data-slim.json` — Données des espèces (générées depuis iNaturalist)
 - `js/fiches-personnelles.json` — Fiches personnalisées
-- `espece/` — Pages statiques par espèce (référencement)
-- `outils/` — Scripts de mise à jour
+- `espece/` — Pages statiques par espèce (référencement) : **générées**, ne pas les modifier à la main
+- `sitemap.xml`, `robots.txt` — Pour les moteurs de recherche (le sitemap est généré)
+- `outils/` — Scripts de mise à jour (`generer-pages-especes.py` régénère les pages `espece/` et `sitemap.xml`)
 - `og.jpg` — Image d'aperçu pour le partage (1200×630)
 - `CNAME`, `LICENSE`
 

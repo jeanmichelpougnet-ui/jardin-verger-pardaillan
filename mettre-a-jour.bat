@@ -10,6 +10,9 @@ if errorlevel 1 (
   exit /b 1
 )
 echo.
+echo Regeneration des pages especes et du sitemap...
+python outils\generer-pages-especes.py
+echo.
 echo Reconstruction du HTML unique...
 python outils\construire-html-unique.py
 echo.
